@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+    color: #222;
+}
+
+/* HEADER */
+header {
+    width: 90%;
+    margin: 25px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 48px;
+    color: #4c68f0;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    font-size: 18px;
+}
+
+nav a.active {
+    color: #4c68f0;
+}
+
+.top-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.small-btn {
+    background-color: #4c68f0;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 14px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.small-btn:hover {
+    transform: scale(1.05);
+}
+
+/* MAIN */
+.hero {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 80vh;
+}
+
+/* LEFT */
+.left {
+    width: 48%;
+    z-index: 2;
+}
+
+.left h2 {
+    font-size: 72px;
+    line-height: 1.1;
+    margin-bottom: 30px;
+}
+
+.left h2 span {
+    color: #4c68f0;
+}
+
+.left p {
+    font-size: 22px;
+    line-height: 1.5;
+    margin-bottom: 22px;
+    max-width: 900px;
+}
+
+.blue {
+    color: #6b7df7;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.main-btn {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #4c68f0;
+    color: white;
+    text-decoration: none;
+    padding: 18px 34px;
+    border-radius: 30px;
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background-color: #3552dd;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(76, 104, 240, 0.4);
+}
+
+/* RIGHT */
+.right {
+    width: 48%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 700px;
+}
+
+.blue-circle {
+    width: 900px;
+    height: 900px;
+    background-color: #4c68f0;
+    border-radius: 50%;
+    position: absolute;
+    right: -280px;
+    top: 20px;
+    z-index: 1;
+}
+
+.right img {
+    width: 700px;
+    position: relative;
+    z-index: 2;
+    animation: floatImage 3s ease-in-out infinite;
+}
+
+/* Animation image */
+@keyframes floatImage {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* TABLETTE */
+@media (max-width: 1100px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+    }
+
+    .left h2 {
+        font-size: 50px;
+    }
+
+    .left p {
+        font-size: 18px;
+    }
+
+    .blue-circle {
+        width: 500px;
+        height: 500px;
+        right: 50%;
+        transform: translateX(50%);
+        top: 40px;
+    }
+
+    .right {
+        min-height: 500px;
+    }
+
+    .right img {
+        width: 380px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+    .logo {
+        font-size: 36px;
+    }
+
+    nav {
+        flex-direction: column;
+        background-color: black;
+        width: 100%;
+        padding: 25px 0;
+    }
+
+    nav a {
+        color: white;
+        font-size: 22px;
+    }
+
+    .top-buttons {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+        background-color: #4c68f0;
+        padding: 20px 0;
+    }
+
+    .small-btn {
+        width: 220px;
+        text-align: center;
+        border: 2px solid white;
+        background-color: transparent;
+        border-radius: 18px;
+    }
+
+    .left h2 {
+        font-size: 34px;
+    }
+
+    .left p {
+        font-size: 16px;
+    }
+
+    .main-btn {
+        font-size: 18px;
+        padding: 14px 24px;
+    }
+
+    .blue-circle {
+        width: 320px;
+        height: 320px;
+    }
+
+    .right {
+        min-height: 340px;
+    }
+
+    .right img {
+        width: 240px;
+    }
+}
